@@ -66,7 +66,7 @@ title: How VCs Are Putting AI Agents to Work
 Source: [[How VCs Are Putting AI Agents to Work]]
 ````
 
-The block keeps its own link, so it plays by itself. The wikilink gives a backlink and survives renames. Tested in Obsidian. Built, and waiting for a release.
+The block keeps its own link, so it plays by itself. The wikilink gives a backlink and survives renames. Tested in Obsidian. Shipped in Stenographer 0.3.1.
 
 ### 2. One source, one file
 
@@ -92,7 +92,7 @@ Each plugin stands alone, so this is a set of frontmatter names that each reads.
 
 | Where | Change |
 |---|---|
-| Stenographer | A `Source` line below each player (built) |
+| Stenographer | A `Source` line below each player (shipped in 0.3.1) |
 | Cite Wide | Find a source note by link. Promote that note, instead of always using `Citations/<hex>.md` |
 | Metafetch | Not checked. It writes `url` and `og_*` fields |
 | Perplexed | Not checked |
