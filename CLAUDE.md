@@ -17,8 +17,9 @@ Each plugin in `plugin-modules/` is its own git submodule with its own
 `manifest.json`, `changelog/`, `context-v/`, and releases. There is no
 Content Farm plugin to install, release, or submit to Obsidian.
 
-The `main.ts`, `manifest.json`, `src/`, and build files at this level are left
-over from an early attempt at one combined plugin. Don't build on them.
+Obsidian doesn't allow nested plugins, so each one is added on its own. Don't
+put plugin files (`main.ts`, `manifest.json`) at this level. An early combined
+plugin was removed in December 2026.
 
 Start every new plugin as its own `plugin-modules/<name>/` submodule.
 
@@ -52,10 +53,9 @@ edited here.
 
 - **TypeScript-first** for every plugin module. Plain JS only when
   patching legacy code or interop with non-TS Obsidian APIs.
-- **`pnpm`** at the workspace level; each plugin module may have its
-  own `package.json` with `pnpm` or `bun` per its own conventions.
-- **`esbuild`** is the
-  default build tool for plugin modules (`esbuild.config.mjs` at the module
+- **`pnpm`** for each plugin; there is no `package.json` at this level.
+  Each plugin module has its own `package.json` with `pnpm` or `bun` per its own conventions.
+- **`esbuild`** is the default build tool for plugin modules (`esbuild.config.mjs` at the module
   root produces `main.js` from `main.ts`).
 - **Obsidian plugin spec discipline**:
   - `manifest.json` is the source of truth for plugin version, name,

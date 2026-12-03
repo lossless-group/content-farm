@@ -1,2 +1,4 @@
+# No plugin lives at this level. This file stays so plugins without their own
+# pnpm-workspace.yaml don't join the workspace in lossless-monorepo.
 packages:
   - '.'

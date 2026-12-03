@@ -2,7 +2,7 @@
 
 **The home of The Lossless Group's Obsidian plugins.** They help you research, cite, illustrate and transcribe, so your notes become content worth publishing.
 
-Content Farm isn't a plugin you install. It's a *homerepo*: one place that holds all our plugins, plus the plans and lessons they share. Install only the plugins you want.
+Content Farm isn't a plugin you install. It's a *homerepo*: one place that holds all our plugins, plus the plans and lessons they share. Obsidian doesn't allow plugins inside plugins, so install each one you want by itself.
 
 [See the website](https://lossless-group.github.io/content-farm/) · [See it used in our content](https://github.com/lossless-group/lossless-content)
 
