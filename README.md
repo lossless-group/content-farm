@@ -22,6 +22,10 @@ This is an attempt to unify a lot of content generating scripts into one plugin.
 ![Metafetch: An Obsidian Community Plugin by The Lossless Group](https://i.imgur.com/0v6sPkv.png)
 ***
 
+## Transcript and Media Modules:
+**[Stenographer](https://github.com/lossless-group/stenographer)** turns videos, podcasts and meetings into searchable transcripts, and plays them inside your notes.
+***
+
 ## Third Party Obsidian Plugins:
 ![Obsidian Git: A fork of Obsidian Git by [Vinzent03](https://github.com/Vinzent03)](https://i.imgur.com/0v6sPkv.png)
 

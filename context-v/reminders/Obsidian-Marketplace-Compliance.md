@@ -132,6 +132,10 @@ The portal builds the tagged source and compares. *"Build output does not match 
 - Let the release workflow make the release. Perplexed 0.6.0 was released by hand first, so its workflow failed with "a release with the same tag name already exists", and its attested files were never attached.
 - Check before tagging: build twice and compare with `shasum main.js`.
 
+### Update the review checker before each submission
+
+`eslint-plugin-obsidianmd` 0.6.0 found problems 0.4.2 passed: title-case labels, a leftover `mySetting` from the sample plugin, and errors thrown without their `cause`. ESLint 10.16 also crashes if code rules run on the JSON files it lints, so limit them to `**/*.ts`.
+
 ### `builtin-modules` npm dep is flagged
 
 If `esbuild.config.mjs` imports `builtin-modules` to externalize Node built-ins, swap to the dep-free Node 14+ alternative:
@@ -180,7 +184,7 @@ Long files get an anchor-link TOC at the top. Canonical: `context-v/skills/chang
 ## Adopt the Local Lint Plugin First
 
 ```bash
-pnpm add -D @obsidianmd/eslint-plugin
+pnpm add -D eslint-plugin-obsidianmd@latest
 ```
 
 In `eslint.config.mjs`, extend the plugin's recommended config alongside whatever's already there. Wire `eslint .` into your `pnpm build` so violations fail the build locally, not the bot.
