@@ -1,30 +1,26 @@
-# Agent instructions for `content-farm` (the Obsidian plugin family pseudomonorepo)
+# Agent instructions for `content-farm` (the homerepo for our Obsidian plugins)
 
 ## What this is
 
-`content-farm` is a child of `lossless-monorepo` and itself a pseudomonorepo —
+`content-farm` is a child of `lossless-monorepo` and itself a homerepo —
 a parent that aggregates child repos primarily to host a parent-level
 `context-v/`. It is the **home for The Lossless Group's family of Obsidian
 plugins**: image generation, citation formatting, web-research integration,
 local-LLM bridging, metadata fetching, file transport, and the other
 content-authoring affordances we keep extending.
 
-The directory is two things at once and both shapes matter:
+**Content Farm is not an Obsidian plugin. It's a homerepo:** the place where our
+plugins live side by side, with one shared `context-v/`. (Older docs say
+"pseudomonorepo". Same thing.)
 
-1. **A standalone Obsidian plugin in its own right** — the top-level
-   `main.ts` / `manifest.json` / `esbuild.config.mjs` ship the umbrella
-   "Content Farm" plugin that bundles the most stable modules into one
-   installable package for end users.
-2. **A pseudomonorepo of individual plugins** — `plugin-modules/`
-   contains each Lossless plugin as its own git submodule, plus a few
-   vendored upstream plugins we study or extend.
+Each plugin in `plugin-modules/` is its own git submodule with its own
+`manifest.json`, `changelog/`, `context-v/`, and releases. There is no
+Content Farm plugin to install, release, or submit to Obsidian.
 
-When adding a new plugin, default to writing it as its own
-`plugin-modules/<name>/` submodule first, with its own `manifest.json`,
-`changelog/`, `context-v/`, and Obsidian-plugin scaffold. Promote into
-the umbrella plugin only when the module has earned independent users
-and is stable enough that bundling it doesn't churn the umbrella's
-release cadence.
+The `main.ts`, `manifest.json`, `src/`, and build files at this level are left
+over from an early attempt at one combined plugin. Don't build on them.
+
+Start every new plugin as its own `plugin-modules/<name>/` submodule.
 
 ## Children of this tree
 
@@ -58,8 +54,8 @@ edited here.
   patching legacy code or interop with non-TS Obsidian APIs.
 - **`pnpm`** at the workspace level; each plugin module may have its
   own `package.json` with `pnpm` or `bun` per its own conventions.
-- **`esbuild`** is the build tool for the umbrella plugin and the
-  default for new plugin modules (`esbuild.config.mjs` at the module
+- **`esbuild`** is the
+  default build tool for plugin modules (`esbuild.config.mjs` at the module
   root produces `main.js` from `main.ts`).
 - **Obsidian plugin spec discipline**:
   - `manifest.json` is the source of truth for plugin version, name,
@@ -120,7 +116,7 @@ that isn't already linked; never clobbers a non-symlink. Re-run it freely.
 ## See also
 
 - `../AGENTS.md` — root, the HARD STOP relocation rules and tree-wide guidance
-- `README.md` — the public-facing description of the umbrella plugin
+- `README.md` — the public-facing description of this homerepo and its plugins
 - `plugin-modules/cite-wide/AGENTS.md`, `plugin-modules/image-gin/AGENTS.md` —
   module-specific guidance that overrides this file for those scopes
 - `context-v/skills/search-lossless-corpus/SKILL.md` — full Chroma querying discipline (via the parent skills tree)

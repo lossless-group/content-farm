@@ -1,7 +1,7 @@
 {
 	"name": "content-farm",
 	"version": "0.0.1",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"description": "Homerepo for The Lossless Group's Obsidian plugins.",
 	"main": "main.js",
 	"scripts": {
 		"dev": "node esbuild.config.mjs",
