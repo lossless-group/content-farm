@@ -42,10 +42,13 @@ authoritative list — this is a snapshot):
 | `filestarter/` | Scaffold new content files from templates with frontmatter |
 | `grab-reference/` | Capture references (URLs, papers, etc.) into a vault structure |
 | `plunk-it/` | (check the module README) |
-| `obsidian-git/` | Vendored upstream — study, do not modify |
+| `stenographer/` | Transcripts of videos, podcasts and meetings, and players inside notes |
+| `obsidian-git/` | Fork of upstream — study, do not modify. To update, merge upstream `master` |
 | `obsidian-textgenerator-plugin/` | Vendored upstream — study, do not modify |
+| `obsidian-smart-connections/` | Vendored upstream — study, do not modify. Its license bars using the code in a plugin that competes with its paid products |
+| `obsidian-task-manager/` | Fork of upstream, currently unmodified — study, do not modify |
 
-The Lossless plugins above are Lossless-authored; the two `obsidian-*`
+The Lossless plugins above are Lossless-authored; the four `obsidian-*`
 plugins are vendored upstream as reference material and should not be
 edited here.
 

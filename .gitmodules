@@ -52,3 +52,6 @@
 	path = plugin-modules/stenographer
 	url = https://github.com/lossless-group/stenographer.git
 	branch = development
+[submodule "plugin-modules/obsidian-smart-connections"]
+	path = plugin-modules/obsidian-smart-connections
+	url = https://github.com/brianpetro/obsidian-smart-connections.git

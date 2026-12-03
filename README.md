@@ -27,9 +27,17 @@ This is an attempt to unify a lot of content generating scripts into one plugin.
 ***
 
 ## Third Party Obsidian Plugins:
-![Obsidian Git: A fork of Obsidian Git by [Vinzent03](https://github.com/Vinzent03)](https://i.imgur.com/0v6sPkv.png)
 
-Thanks to [Vinzent03](https://github.com/Vinzent03) for his [Obsidian Git](https://github.com/Vinzent03/obsidian-git) plugin.
+We keep these to study and learn from. Thanks to the people who make them.
+
+| Plugin | By | What it does |
+|---|---|---|
+| [Obsidian Git](https://github.com/Vinzent03/obsidian-git) | Vinzent03 | Backs up a vault with Git |
+| [Smart Connections](https://github.com/brianpetro/obsidian-smart-connections) | Brian Petro | Finds related notes |
+| [Text Generator](https://github.com/nhaouari/obsidian-textgenerator-plugin) | nhaouari | Writes text with AI |
+| [Task Manager](https://github.com/antoneheyward/obsidian-task-manager) | antoneheyward | Manages tasks and events |
+
+Each has its own license. Read it before reusing any code.
 
 ***
 
