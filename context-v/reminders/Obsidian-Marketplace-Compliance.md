@@ -124,6 +124,14 @@ The single most expensive procedural lesson. If the scorecard flags an issue and
 
 Plan for at least one or two rounds.
 
+### The released `main.js` must match a fresh build
+
+The portal builds the tagged source and compares. *"Build output does not match the released main.js artifact"* hit Perplexed 0.6.0 (December 2026) because the esbuild banner wrote the current time into `main.js`. Rebuilt from its tag, the file differed only on that line.
+
+- Put nothing in the bundle that changes between builds: no `new Date()`, no random ids. `file-transporter`, `filestarter`, `lmstud-yo`, `image-wrangler` and `plunk-it` still have the timestamp line.
+- Let the release workflow make the release. Perplexed 0.6.0 was released by hand first, so its workflow failed with "a release with the same tag name already exists", and its attested files were never attached.
+- Check before tagging: build twice and compare with `shasum main.js`.
+
 ### `builtin-modules` npm dep is flagged
 
 If `esbuild.config.mjs` imports `builtin-modules` to externalize Node built-ins, swap to the dep-free Node 14+ alternative:
