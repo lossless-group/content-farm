@@ -11,12 +11,23 @@ Content Farm isn't a plugin you install. It's a *homerepo*: one place that holds
 | Plugin | What it does |
 |---|---|
 | [Cite Wide](https://github.com/lossless-group/cite-wide) | Manages citations across a whole vault |
+| [Dress Code](https://github.com/lossless-group/dress-code) | Turns notes into Word documents that match your brand. New, and waiting for Obsidian's review |
 | [Image Gin](https://github.com/lossless-group/image-gin) | Makes, finds and uploads images |
 | [Metafetch](https://github.com/lossless-group/metafetch) | Fills in a note's details from a web page or book catalogue |
 | [Perplexed](https://github.com/lossless-group/perplexed-plugin) | Writes research with sources, using AI |
 | [Stenographer](https://github.com/lossless-group/stenographer) | Turns videos, podcasts and meetings into transcripts, and plays them in notes |
 
-More are in [`plugin-modules/`](plugin-modules), including early experiments.
+### Early experiments
+
+These aren't in Obsidian's plugin directory, and some may not work yet.
+
+| Project | What it's for |
+|---|---|
+| [Filestarter](https://github.com/lossless-group/obsidian-plugin-starter) | Starter code for new plugins |
+| [Grab Reference](https://github.com/lossless-group/grab-reference) | Saving sources. A service, not a plugin yet |
+| [Image Wrangler](https://github.com/lossless-group/ai-image-wrangler-obsidian-plugin) | Making images with AI |
+| [LMStud Yo](https://github.com/lossless-group/lmstud-yo) | Writing with AI models on your own computer |
+| [Plunk It](https://github.com/lossless-group/plunk-it) | Sending emails with Plunk |
 
 ## Third-party plugins
 
