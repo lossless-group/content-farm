@@ -41,7 +41,7 @@ We have several repos that violate this in either the repo name, the manifest, o
 | Current repo (GitHub) | Current manifest `name` | Proposed names | Rename status |
 |---|---|---|---|
 | `lossless-group/obsidian-plugin-starter` | "Obsidian Starter" | repo: `filestarter`, manifest name: "Filestarter" | **on-disk renamed** to `filestarter` (May 2026); GitHub remote still `obsidian-plugin-starter.git`; manifest `name` and `id` still old |
-| `lossless-group/obsidian-google-docs` (now `google-docs-api-plugin`) | "Google Docs Connector" | repo: `file-transporter`, manifest name: "File Transporter" | **on-disk renamed** to `file-transporter` (May 2026); GitHub remote still `google-docs-api-plugin.git`; manifest `name` and `id` still old |
+| `lossless-group/obsidian-google-docs` (now `google-docs-api-plugin`) | "Google Docs Connector" | repo: `dress-code`, manifest name: "Dress Code" | **Done** 2026-12-03: folder, GitHub repo, manifest `name`, and `id` |
 | `lossless-group/perplexed-plugin` | "Perplexed" | repo: `perplexed`, drop the `-plugin` suffix | manifest `name` already correct; GitHub remote still has `-plugin` suffix |
 | `lossless-group/cite-wide` | "Cite Wide" | no change needed | clean |
 | `lossless-group/image-gin` | "Image Gin" | no change needed | clean |

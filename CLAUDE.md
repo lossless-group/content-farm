@@ -35,7 +35,7 @@ authoritative list — this is a snapshot):
 | `perplexed/` | Local Perplexica integration for citation-driven web research |
 | `lmstud-yo/` | LM Studio bridge — call local models from Obsidian commands |
 | `metafetch/` | OpenGraph / metadata fetcher for URLs pasted into Obsidian |
-| `file-transporter/` | Move and reorganize files within a vault with rules |
+| `dress-code/` | Turn notes into branded Word documents (not built yet) |
 | `filestarter/` | Scaffold new content files from templates with frontmatter |
 | `grab-reference/` | Capture references (URLs, papers, etc.) into a vault structure |
 | `plunk-it/` | (check the module README) |

@@ -93,7 +93,7 @@ Any plugin in `plugin-modules/` that creates a folder before writing a file has
 the same exposure. Worth an audit pass:
 
 - `filestarter` — scaffolds new files from templates into configured folders
-- `file-transporter` — moves files between folders by rule
+- `dress-code` (was `file-transporter`) — saves exported documents to a folder
 - `grab-reference` — captures references into a vault structure
 - `image-gin` — writes generated images to an assets folder
 

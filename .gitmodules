@@ -30,9 +30,9 @@
 	path = plugin-modules/filestarter
 	url = https://github.com/lossless-group/obsidian-plugin-starter.git
 	branch = development
-[submodule "plugin-modules/file-transporter"]
-	path = plugin-modules/file-transporter
-	url = https://github.com/lossless-group/google-docs-api-plugin.git
+[submodule "plugin-modules/dress-code"]
+	path = plugin-modules/dress-code
+	url = https://github.com/lossless-group/dress-code.git
 	branch = development
 [submodule "plugin-modules/metafetch"]
 	path = plugin-modules/metafetch
