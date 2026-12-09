@@ -3,10 +3,11 @@ name: Deploy splash to GitHub Pages
 on:
   push:
     branches: [main]
-  # Picks up new changelog and context-v documents from content-farm and every
-  # plugin. Off the top of the hour, when GitHub delays scheduled runs the most.
-  schedule:
-    - cron: '7,22,37,52 * * * *'
+  # A push to content-farm@development or a plugin that touches changelog/,
+  # context-v/ or .gitmodules reaches lossless-hook-relay, which fires this.
+  # No timer: the site rebuilds only when its documents changed.
+  repository_dispatch:
+    types: [content-pushed]
   workflow_dispatch:
 
 permissions:
